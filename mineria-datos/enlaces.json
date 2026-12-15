@@ -1,0 +1,416 @@
+{
+ "app": "mineria-datos-salud",
+ "actualizado": "2026-12-14T09:48:55Z",
+ "novedades": [
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Seminario",
+   "fuente": "Universidad de Ottawa (OMARI)",
+   "fecha": "2026-10-28",
+   "agregado": "2026-12-01",
+   "titulo": "Más allá del AUC: cómo evaluar un modelo de predicción clínica",
+   "resumen": "Resume un seminario sobre desarrollo y validación de modelos: un AUC alto no garantiza que cada probabilidad estimada sea correcta ni que usar el modelo mejore las decisiones.",
+   "porque": "Al auditar un modelo hay que pedir calibración y utilidad clínica, no solo discriminación.",
+   "url": "https://www.uottawa.ca/faculty-medicine/research-and-innovation/omari-newsletter-blogs/beyond-auc-how-evaluate-clinical-prediction-model",
+   "eval": {
+    "diseno": "opinion",
+    "nivel": "Muy baja",
+    "resp": {
+     "nivel": "Muy baja"
+    },
+    "just": {
+     "nivel": "Es el resumen de un seminario publicado en el boletín de un instituto, sin lista de referencias publicadas; las recomendaciones coinciden con TRIPOD+AI, pero como evidencia es opinión de expertos."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "West J Emerg Med",
+   "fecha": "2026-10-14",
+   "agregado": "2026-12-01",
+   "titulo": "Pronóstico de las llegadas diarias a la guardia: comparación de cinco métodos",
+   "resumen": "Compara métodos estadísticos y de machine learning (XGBoost, LightGBM y redes LSTM, entre otros) para anticipar cuántos pacientes llegarán a la guardia cada día.",
+   "porque": "Sirve para planificar personal y camas antes del pico, en lugar de reaccionar cuando ya ocurrió.",
+   "url": "https://escholarship.org/content/qt40b3p40m/qt40b3p40m.pdf",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "3.202 días consecutivos (2017-2025) de una sola guardia, sin fechas faltantes ni duplicadas.",
+     "d2": "Modelos de series temporales: usan solo los 365 días previos a cada pronóstico, sin información del futuro.",
+     "d3": "El resultado (llegadas diarias) es un recuento objetivo del registro.",
+     "d4": "Validación interna con ventanas móviles (453 semanas), adecuada; pero no hubo validación externa, no se informan los órdenes de ARIMA/SARIMA y hay inconsistencias menores entre métodos y resultados.",
+     "apl": "Una sola guardia académica de EE. UU.: los propios autores advierten que el desempeño puede ser optimista en otros contextos."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Informe técnico",
+   "fuente": "Gobierno de Gales",
+   "fecha": "2026-09-15",
+   "agregado": "2026-12-01",
+   "titulo": "Gales revisa cuánto acertaron sus proyecciones de internaciones del invierno 2025-26",
+   "resumen": "Evaluación retrospectiva de los modelos que proyectaban a dos semanas las internaciones diarias por COVID-19, influenza y VSR.",
+   "porque": "Ejemplo de buena práctica: comparar cada temporada lo pronosticado con lo ocurrido antes de volver a usar el modelo.",
+   "url": "https://www.gov.wales/sites/default/files/publications/2026-09/retrospective-analysis-short-term-projections-winter-2025-26_0.pdf",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "bajo",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Datos de vigilancia de Public Health Wales para todo el país.",
+     "d2": "Proyecciones a 14 días con datos disponibles al momento de proyectar.",
+     "d3": "Internaciones con prueba de laboratorio positiva: definición estándar.",
+     "d4": "Compara lo proyectado con lo observado con métricas adecuadas (WIS, cobertura de intervalos, sesgo). El hallazgo es que los intervalos fueron demasiado estrechos y que se subestimaron los picos: es un resultado, no un sesgo del análisis.",
+     "apl": "Sistema de salud y vigilancia del Reino Unido: sirve como ejemplo de método, no para trasladar sus números."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Int J Qual Health Care",
+   "fecha": "2026-10-05",
+   "agregado": "2026-12-01",
+   "titulo": "Gráfico I′: una versión mejorada del gráfico de valores individuales",
+   "resumen": "Estudio preliminar de una variante del gráfico de control de valores individuales, pensada para datos de salud que no cumplen los supuestos de los gráficos clásicos.",
+   "porque": "Ayuda a elegir el gráfico de control correcto cuando no hay un numerador y denominador claros.",
+   "url": "https://orca.cardiff.ac.uk/id/eprint/189973/1/mzag159.pdf",
+   "eval": {
+    "diseno": "metodo",
+    "nivel": "Baja",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Estudio metodológico que los autores llaman preliminar: simulaciones indicativas, un solo escenario de cambio especial y comparación casi solo con el gráfico I clásico. Útil como idea, falta evaluación más amplia."
+    }
+   }
+  },
+  {
+   "alg": "Validación de puntajes de gravedad (PIM, PRISM)",
+   "tipo": "Artículo",
+   "fuente": "World J Clin Pediatr, vol. 15(4), diciembre de 2026",
+   "fecha": "",
+   "agregado": "2026-12-01",
+   "titulo": "Desempeño de PIM, PRISM y PELOD en una terapia pediátrica con recursos limitados",
+   "resumen": "Estudio observacional en una UTIP del norte de la India que compara la discriminación y la calibración de tres puntajes de gravedad.",
+   "porque": "Recuerda que un puntaje debe validarse localmente antes de usarlo para comparar la mortalidad entre unidades.",
+   "url": "https://www.wjgnet.com/2219-2808/full/v15/i4/120054.htm",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "incierto",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "incierta"
+    },
+    "just": {
+     "d1": "Prospectivo y consecutivo en una UTIP, pero excluyó a los pacientes con datos insuficientes sin informar cuántos fueron.",
+     "d2": "PIM-3 con datos de la primera hora; PRISM-III y PELOD-2 con los peores valores de 24 h, cotejados por dos investigadores.",
+     "d3": "Mortalidad a 30 días: resultado objetivo.",
+     "d4": "Solo 175 pacientes y 24 muertes, sin cálculo del tamaño de muestra (para validar un modelo se recomiendan alrededor de 100 eventos); intervalos de confianza amplios y prueba de Hosmer-Lemeshow con poca potencia.",
+     "apl": "Una UTIP de la India con mortalidad del 13,7 %: la calibración puede ser distinta en una UTIP argentina."
+    }
+   }
+  },
+  {
+   "alg": "Reglas de asociación (canasta)",
+   "tipo": "Artículo",
+   "fuente": "Front Oncol",
+   "fecha": "2026-11-17",
+   "agregado": "2026-12-14",
+   "titulo": "Reglas de asociación para detectar patrones de riesgo de infección pulmonar en adultos con leucemia aguda",
+   "resumen": "Aplica Apriori a datos de las primeras 24 h de internación y convierte las reglas estables en predictores; el modelo basado en reglas discriminó algo peor que una regresión logística clásica.",
+   "porque": "Muestra cómo leer soporte, confianza y lift en datos clínicos, y que las reglas sirven más para explorar patrones que para predecir.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43121339/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "incierto",
+     "d2": "bajo",
+     "d3": "incierto",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Cohorte retrospectiva de un solo hospital (1.243 internaciones de 969 pacientes); varias internaciones por paciente.",
+     "d2": "Predictores de las primeras 24 h tras el ingreso, disponibles antes del resultado.",
+     "d3": "El abstract no detalla cómo se definió ni se confirmó la infección pulmonar.",
+     "d4": "Muchos eventos (620 en desarrollo), imputación múltiple y calibración informada; pero solo validación temporal en el mismo centro (249 episodios).",
+     "apl": "Hematología de un hospital de China, con 62 % de infección: no es trasladable a auditoría argentina sin validación local."
+    }
+   }
+  },
+  {
+   "alg": "Clusters y fenotipos",
+   "tipo": "Artículo",
+   "fuente": "J Clin Med",
+   "fecha": "2026-12-02",
+   "agregado": "2026-12-14",
+   "titulo": "Fenotipos de vulnerabilidad según la valoración geriátrica integral y mortalidad al año",
+   "resumen": "Agrupa a 533 adultos mayores en tres perfiles de vulnerabilidad a partir de 15 variables geriátricas y compara su mortalidad a un año.",
+   "porque": "Ejemplo de cómo segmentar una población afiliada en perfiles de riesgo para orientar recursos.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175431/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "nc",
+     "ram3": "si",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Pacientes de un solo centro geriátrico terciario de China; el abstract no dice si fueron consecutivos.",
+     "ram1": "Ajustó solo por edad y sexo; los intervalos de confianza son muy amplios (OR 39,8; IC 7-433).",
+     "ram2": "El abstract no informa pérdidas de seguimiento al año.",
+     "ram3": "La misma valoración y el mismo seguimiento para todos los pacientes.",
+     "ram4": "El resultado es la mortalidad por todas las causas, objetiva."
+    }
+   }
+  },
+  {
+   "alg": "Árboles de decisión y reglas clínicas",
+   "tipo": "Artículo",
+   "fuente": "J Clin Med",
+   "fecha": "2026-12-03",
+   "agregado": "2026-12-14",
+   "titulo": "Modelos basados en árboles de decisión para predecir reinternaciones a 30 días en adultos mayores con enfermedad inflamatoria intestinal",
+   "resumen": "Entrena random forest y XGBoost con una base nacional de reinternaciones de EE. UU. y los prueba en un año posterior.",
+   "porque": "La reinternación a 30 días es un indicador de gestión; útil para ver qué variables usan estos modelos y sus límites.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43175460/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "incierto",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Base administrativa nacional de EE. UU. con 167.200 internaciones.",
+     "d2": "Incluye los cargos totales y la duración de la estadía, que se conocen recién al alta; no queda claro el momento de predicción.",
+     "d3": "Reinternación a 30 días registrada en la base: resultado objetivo.",
+     "d4": "Con 3,2 % de eventos informan exactitud de 0,95, métrica engañosa con clases desbalanceadas; no informan calibración.",
+     "apl": "Datos de facturación de EE. UU.: otra estructura de financiación y codificación."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Revisión",
+   "fuente": "World J Pediatr Congenit Heart Surg",
+   "fecha": "2026-12-13",
+   "agregado": "2026-12-14",
+   "titulo": "Machine learning para predecir resultados de la cirugía cardíaca pediátrica: revisión sistemática de la calidad del informe y la preparación para el uso",
+   "resumen": "Revisa 36 estudios con la guía TRIPOD-AI y encuentra cumplimiento moderado, con fallas en calibración, datos faltantes y validación externa; ninguno se implementó en la práctica.",
+   "porque": "Confirma qué pedir antes de aceptar un modelo de IA: calibración, validación externa y disponibilidad del modelo.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43181045/",
+   "eval": {
+    "diseno": "rs",
+    "resp": {
+     "meta": false,
+     "am1": "si",
+     "am2": "parcial",
+     "am3": "parcial",
+     "am4": "parcial",
+     "am5": "parcial",
+     "am6": "parcial",
+     "am7": "parcial",
+     "am8": "parcial",
+     "am9": "parcial",
+     "am10": "parcial",
+     "am13": "parcial",
+     "am14": "parcial",
+     "am16": "parcial"
+    },
+    "just": {
+     "am1": "Pregunta clara: modelos de ML en menores de 18 años operados del corazón.",
+     "am2": "Dice seguir PRISMA; el abstract no menciona protocolo registrado.",
+     "am3": "Incluye estudios que aplican ML; no explica la elección de diseños.",
+     "am4": "Búsqueda en bases médicas 2005-2025; no detalla cuáles ni literatura gris.",
+     "am5": "No figura en el abstract si la selección fue por duplicado.",
+     "am6": "No figura en el abstract si la extracción fue por duplicado.",
+     "am7": "No figura la lista de excluidos en el abstract.",
+     "am8": "Informa 36 estudios y 625.068 procedimientos; falta ver el detalle.",
+     "am9": "Evaluó calidad del informe (TRIPOD-AI) y preparación (TEHAI), no riesgo de sesgo con PROBAST.",
+     "am10": "No figura en el abstract.",
+     "am13": "Las conclusiones mencionan las deficiencias, pero sin evaluación formal del sesgo.",
+     "am14": "Describe la variedad de resultados y modelos; no hay metaanálisis.",
+     "am16": "No figura en el abstract."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Artículo",
+   "fuente": "J Eval Clin Pract, vol. 32(8), diciembre de 2026",
+   "fecha": "",
+   "agregado": "2026-12-14",
+   "titulo": "Discriminar no es clasificar: cómo la regla de decisión cambia la detección de pacientes de bajo riesgo",
+   "resumen": "Con un modelo de riesgo cardiovascular de tres categorías muestra que un AUC aceptable puede convivir con muy pocos pacientes clasificados como de bajo riesgo si se usa la regla de la probabilidad más alta.",
+   "porque": "Recuerda pedir el umbral de decisión y el desempeño por categoría, no solo el AUC global.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158337/",
+   "eval": {
+    "diseno": "metodo",
+    "nivel": "Baja",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Análisis de un solo conjunto transversal de 1.529 adultos de un hospital de Bangladés, con validación en una muestra reservada de 306; el mensaje metodológico es sólido pero se apoya en un único ejemplo."
+    }
+   }
+  },
+  {
+   "alg": "Ley de Benford",
+   "tipo": "Revisión",
+   "fuente": "Molecules",
+   "fecha": "2026-12-07",
+   "agregado": "2026-12-14",
+   "titulo": "La ley de Benford en el descubrimiento de fármacos y la ciencia biomédica",
+   "resumen": "Revisión narrativa que explica la base matemática de la ley y advierte que un desvío puede deberse a umbrales, selección o límites biológicos, no solo a errores.",
+   "porque": "Útil para interpretar con cautela un desvío de Benford antes de sospechar manipulación de datos.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43176933/",
+   "eval": {
+    "diseno": "opinion",
+    "nivel": "Muy baja",
+    "resp": {
+     "nivel": "Muy baja"
+    },
+    "just": {
+     "nivel": "Revisión narrativa de un solo autor, sin búsqueda sistemática: equivale a opinión de experto."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "Int J Health Plann Manage, vol. 42(1), enero de 2027",
+   "fecha": "",
+   "agregado": "2026-12-14",
+   "titulo": "Pronóstico de llegadas diarias a la guardia con series de tiempo: experiencia en Arabia Saudita",
+   "resumen": "Compara seis métodos con 418.835 consultas de 2019-2023; SARIMA, SARIMAX y XGBoost rindieron casi igual y superaron a los métodos ingenuos.",
+   "porque": "Muestra que modelos simples e interpretables alcanzan para planificar guardias; la estacionalidad semanal explica casi todo.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43137573/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Registros de todas las consultas de un programa de salud de Jubail durante cinco años.",
+     "d2": "Calendario, feriados, clima y rezagos disponibles al momento de pronosticar.",
+     "d3": "Recuento diario de llegadas: resultado objetivo.",
+     "d4": "Prueba un año completo (2023) con pronóstico móvil a un día; sin validación externa ni intervalos de predicción informados en el abstract.",
+     "apl": "Una sola red de Arabia Saudita con feriados propios: sirve el método, no los números."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "JMIR AI",
+   "fecha": "2026-11-30",
+   "agregado": "2026-12-14",
+   "titulo": "Temperatura y pronóstico directo a 1-7 días de la demanda de emergencias: estudio de series de tiempo de un hospital",
+   "resumen": "En tres años de datos de una red de emergencias de Hungría, el calor extremo se asoció a más consultas, pero agregar el clima no mejoró los pronósticos.",
+   "porque": "Ayuda a decidir si vale la pena sumar datos meteorológicos al pronóstico de demanda de guardia.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43116758/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "bajo",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "1.096 días consecutivos de un sistema de emergencias con varias sedes.",
+     "d2": "Usa solo el clima disponible al momento de pronosticar.",
+     "d3": "Recuento de contactos y muertes; analizó aparte los faltantes de fin de semana.",
+     "d4": "Selección en 2024 y evaluación única en 2025, comparación con métodos de referencia e intervalos de predicción; los autores piden evaluación prospectiva multicéntrica.",
+     "apl": "Un solo sistema de Hungría con clima distinto: hay que validarlo localmente."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Pediatr Qual Saf",
+   "fecha": "2026-12-11",
+   "agregado": "2026-12-14",
+   "titulo": "Un millón de dosis sin daño: mejora de calidad para reducir eventos adversos graves por medicamentos en pediatría",
+   "resumen": "Hospital pediátrico que, con ciclos de mejora y gráficos de control, llevó la tasa de eventos adversos graves por medicamentos a cero durante un año.",
+   "porque": "Ejemplo de uso de gráficos de control para eventos raros (dosis entre eventos) en seguridad del paciente.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178766/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "si",
+     "ram3": "nc",
+     "ram4": "nc"
+    },
+    "just": {
+     "ram0": "Un solo hospital pediátrico de EE. UU.; no hay grupo de comparación.",
+     "ram1": "Antes y después sin control ni ajuste por otros cambios del período.",
+     "ram2": "Seguimiento continuo de toda la población durante más de dos años.",
+     "ram3": "Los eventos dependen del reporte voluntario; el abstract no dice si la notificación cambió durante la intervención.",
+     "ram4": "La clasificación de gravedad (NCC MERP) es por juicio y no figura si fue ciega."
+    }
+   }
+  },
+  {
+   "alg": "Validación de puntajes de gravedad (PIM, PRISM)",
+   "tipo": "Artículo",
+   "fuente": "Front Pediatr",
+   "fecha": "2026-11-24",
+   "agregado": "2026-12-14",
+   "titulo": "Modelo pronóstico de mortalidad a 28 días en sepsis pediátrica comparado con PRISM III y otros puntajes",
+   "resumen": "Desarrolla un nomograma y modelos de machine learning en 654 niños con sepsis y los compara con pSOFA, PRISM III, PCIS y PPS.",
+   "porque": "Recuerda que un modelo nuevo de un solo centro no reemplaza a un puntaje validado sin validación externa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43156455/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "incierto",
+     "d2": "incierto",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Cohorte retrospectiva de una sola UTIP de China, con mortalidad del 35 %.",
+     "d2": "Incluye la ventilación mecánica prolongada, que se conoce recién durante la evolución.",
+     "d3": "Mortalidad a 28 días por cualquier causa: objetiva.",
+     "d4": "231 muertes, imputación múltiple y calibración informada; pero selección por LASSO y solo validación interna y temporal; Hosmer-Lemeshow como prueba de calibración.",
+     "apl": "Una UTIP china con mortalidad muy alta: no trasladable a Argentina sin validación."
+    }
+   }
+  }
+ ],
+ "reemplazos": {}
+}
