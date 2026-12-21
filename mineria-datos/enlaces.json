@@ -1,6 +1,6 @@
 {
  "app": "mineria-datos-salud",
- "actualizado": "2026-12-14T09:48:55Z",
+ "actualizado": "2026-12-21T09:51:00Z",
  "novedades": [
   {
    "alg": "Regresión logística y modelos de predicción",
@@ -408,6 +408,442 @@
      "d3": "Mortalidad a 28 días por cualquier causa: objetiva.",
      "d4": "231 muertes, imputación múltiple y calibración informada; pero selección por LASSO y solo validación interna y temporal; Hosmer-Lemeshow como prueba de calibración.",
      "apl": "Una UTIP china con mortalidad muy alta: no trasladable a Argentina sin validación."
+    }
+   }
+  },
+  {
+   "alg": "Reglas de asociación (canasta)",
+   "tipo": "Artículo",
+   "fuente": "Health Informatics J",
+   "fecha": "2026-12-17",
+   "agregado": "2026-12-21",
+   "titulo": "Uso de anticonceptivos en el posparto en África subsahariana: machine learning y perfiles de no uso con Apriori",
+   "resumen": "Con encuestas de 26 países (62.030 mujeres, muestra ponderada) compara siete algoritmos y usa reglas de asociación Apriori para describir perfiles de mujeres que no usan anticoncepción.",
+   "porque": "Ejemplo de cómo sumar reglas Apriori a un modelo para describir a qué grupos no llega una prestación.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43202592/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "incierto",
+     "d3": "incierto",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Encuestas demográficas y de salud de 26 países, 2016-2023, con 62.030 mujeres (muestra ponderada).",
+     "d2": "Son variables de encuesta; el abstract no aclara si todas se conocen antes del resultado.",
+     "d3": "El uso de anticoncepción surge de la encuesta; el abstract no detalla la definición ni el momento de medición.",
+     "d4": "Reservó 5 países para validar (AUC 89,1%; Brier 0,09), pero usó SMOTE, no informa faltantes y no hay validación externa prospectiva.",
+     "apl": "Encuestas poblacionales de África subsahariana: población y sistema de salud muy distintos."
+    }
+   }
+  },
+  {
+   "alg": "Clusters y fenotipos",
+   "tipo": "Artículo",
+   "fuente": "BMC Geriatr",
+   "fecha": "2026-09-22",
+   "agregado": "2026-12-21",
+   "titulo": "Fenotipos de multimorbilidad cardiometabólica en personas mayores de Chile",
+   "resumen": "Aplica k-means a seis condiciones medidas en 2.031 personas de 60 años o más de la Encuesta Nacional de Salud 2016-2017 y obtiene cuatro perfiles, con diferencias modestas en dolor y cognición.",
+   "porque": "Datos de la región: muestra cómo segmentar por perfil en vez de contar enfermedades, y qué pasa cuando los faltantes se toman como «sano».",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193933/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "nc",
+     "ram3": "si",
+     "ram4": "nc"
+    },
+    "just": {
+     "ram0": "Parte de una encuesta nacional e incluye a todos los de 60 años o más, pero el análisis no usó los ponderadores.",
+     "ram1": "Estudio transversal; ajustó solo por edad y sexo.",
+     "ram2": "No hay seguimiento, y a quienes no tenían una medición se los clasificó como sin esa condición.",
+     "ram3": "Mismos instrumentos (EQ-5D y Mini-Mental abreviado) y personal entrenado para todos.",
+     "ram4": "Dolor y salud percibida son autoinformados; no se menciona evaluación ciega."
+    }
+   }
+  },
+  {
+   "alg": "Clusters y fenotipos",
+   "tipo": "Artículo",
+   "fuente": "Liver Transpl",
+   "fecha": "2026-12-11",
+   "agregado": "2026-12-21",
+   "titulo": "Asignación de hígados fuera de la lista en Estados Unidos: disparadores y variación entre organismos",
+   "resumen": "Analiza 27.550 donantes con regresión mixta, k-means y apareamiento por puntaje de propensión: hubo saltos de lista en el 11,6% de los procesos, entre 3,6% y 37,4% según el organismo, sin que la mezcla de casos lo explique.",
+   "porque": "Buen modelo de auditoría de variación: compara la tasa observada con la esperada por la mezcla de casos.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186115/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "si",
+     "ram1": "si",
+     "ram2": "nc",
+     "ram3": "nc",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Datos nacionales de 57 organismos de procuración; se analizaron los 27.550 donantes con datos completos de 39.020.",
+     "ram1": "Usó modelos mixtos con variables del donante y apareamiento por propensión; puede quedar confusión no medida.",
+     "ram2": "Se excluyó cerca del 29% de los donantes por datos incompletos; el abstract no compara a los excluidos.",
+     "ram3": "Detectó los saltos con códigos y minería de texto de los rechazos; el abstract no informa la exactitud de ese método.",
+     "ram4": "La colocación del órgano y el puesto de aceptación son datos de registro, objetivos."
+    }
+   }
+  },
+  {
+   "alg": "Árboles de decisión y reglas clínicas",
+   "tipo": "Artículo",
+   "fuente": "Cureus",
+   "fecha": "2026-11-11",
+   "agregado": "2026-12-21",
+   "titulo": "Auditoría clínica de ciclo cerrado para mejorar el uso de las reglas de Ottawa de rodilla y tobillo en la guardia",
+   "resumen": "Tras capacitación, afiches y recordatorios, las radiografías que cumplían la regla pasaron de 54,2% (78/144) a 80,0% (76/95) en una guardia del Reino Unido.",
+   "porque": "Es una auditoría replicable: usa una regla clínica como estándar para medir radiografías evitables antes y después de intervenir.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43178910/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "no",
+     "ram3": "nc",
+     "ram4": "no"
+    },
+    "just": {
+     "ram0": "Muestra al azar de 250 registros por ciclo, pero solo de pacientes con radiografía y de un único hospital.",
+     "ram1": "Antes y después sin grupo control ni ajuste; los autores señalan diferencias de edad, lesiones y época del año.",
+     "ram2": "Los criterios de elegibilidad se aplicaron de modo distinto entre los dos ciclos, según los autores.",
+     "ram3": "Misma regla en ambos ciclos, pero depende de lo escrito en la historia clínica, que pudo mejorar con la capacitación.",
+     "ram4": "Los revisores sabían a qué ciclo pertenecía cada caso y no hubo doble revisión."
+    }
+   }
+  },
+  {
+   "alg": "Árboles de decisión y reglas clínicas",
+   "tipo": "Artículo",
+   "fuente": "Pediatr Blood Cancer",
+   "fecha": "2026-12-15",
+   "agregado": "2026-12-21",
+   "titulo": "Desempeño del puntaje AUS para neutropenia febril en niños y jóvenes con sarcoma",
+   "resumen": "En 321 episodios con puntaje calculable, la regla casi no distinguió la infección bacteriana probable (AUROC 0,47) ni la bacteriemia (AUROC 0,52).",
+   "porque": "Recuerda que una regla validada en oncología pediátrica general puede fallar en un subgrupo: conviene pedir validación en la población auditada.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194464/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "incierto",
+     "d2": "alto",
+     "d3": "incierto",
+     "d4": "incierto",
+     "apl": "incierta"
+    },
+    "just": {
+     "d1": "392 episodios de niños y jóvenes con sarcoma; el abstract no dice cómo se seleccionaron ni en cuántos centros.",
+     "d2": "El puntaje no pudo calcularse en 71 de los 392 episodios (18%).",
+     "d3": "El abstract no define «infección bacteriana probable» ni quién la determinó.",
+     "d4": "Informa discriminación sin intervalos de confianza ni calibración; no figura el número de eventos.",
+     "apl": "Población muy específica (sarcoma); el abstract no describe el sistema de atención."
+    }
+   }
+  },
+  {
+   "alg": "Análisis discriminante",
+   "tipo": "Artículo",
+   "fuente": "Int Orthod",
+   "fecha": "2026-12-14",
+   "agregado": "2026-12-21",
+   "titulo": "Modelo discriminante para decidir entre cirugía y ortodoncia en adultos con maloclusión de Clase III",
+   "resumen": "Con 56 medidas cefalométricas de 182 pacientes arma una función de seis variables y la valida en 60 de otra ciudad (AUC 0,964; exactitud 85%). Los autores la consideran solo una herramienta de investigación.",
+   "porque": "Muestra cómo una función discriminante podría respaldar la indicación quirúrgica, y por qué 60 casos no alcanzan para usarla al autorizar.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186478/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "alto",
+     "d2": "bajo",
+     "d3": "incierto",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Cohorte retrospectiva con cantidades casi iguales de casos quirúrgicos y no quirúrgicos, que no reflejan la frecuencia real.",
+     "d2": "Medidas cefalométricas previas al tratamiento, iguales para todos.",
+     "d3": "El resultado es el tratamiento elegido, que depende del criterio profesional; el abstract no dice cómo se decidió.",
+     "d4": "Selección por pasos entre 56 variables con 182 pacientes; validación externa y calibración informadas, pero con solo 60 casos.",
+     "apl": "Solo adultos chinos de etnia han, con parámetros faciales propios de esa población."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Revisión",
+   "fuente": "Diagn Progn Res",
+   "fecha": "2026-12-14",
+   "agregado": "2026-12-21",
+   "titulo": "Factores pronósticos y modelos de mortalidad a 30 días en trauma civil: revisión sistemática y metaanálisis",
+   "resumen": "Reúne 21 estudios (222.112 pacientes). Los modelos tradicionales discriminan bien en conjunto (AUC 0,911), pero el rendimiento cambia mucho entre lugares: pesa más dónde se aplica el modelo que cuál se elige.",
+   "porque": "Antes de comparar hospitales con TRISS u otro puntaje hay que validarlo y recalibrarlo con datos propios.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43188317/",
+   "eval": {
+    "diseno": "rs",
+    "resp": {
+     "meta": true,
+     "am1": "si",
+     "am2": "si",
+     "am3": "parcial",
+     "am4": "si",
+     "am5": "si",
+     "am6": "parcial",
+     "am7": "parcial",
+     "am8": "si",
+     "am9": "si",
+     "am10": "parcial",
+     "am11": "si",
+     "am12": "no",
+     "am13": "parcial",
+     "am14": "si",
+     "am15": "no",
+     "am16": "si"
+    },
+    "just": {
+     "am1": "Define población, factores, comparación, resultado, momento y ámbito (PICOTS).",
+     "am2": "Protocolo registrado en PROSPERO (CRD42024516963).",
+     "am3": "Enumera los diseños admitidos, pero no encontré la justificación de esa elección.",
+     "am4": "Varias bases, IEEE y arXiv, bibliotecaria especializada, referencias revisadas y estrategias publicadas; 8 textos no se consiguieron.",
+     "am5": "Dos revisores independientes y un tercero para los desacuerdos.",
+     "am6": "Usó formularios CHARMS-PF, pero no aclara si la extracción fue por duplicado.",
+     "am7": "Da los motivos y números de los 72 excluidos, sin listar los estudios en el texto principal.",
+     "am8": "Tablas con país, período, ámbito, tamaño, gravedad y criterios de cada estudio.",
+     "am9": "QUIPS para factores pronósticos y PROBAST+AI para modelos, con evaluación independiente.",
+     "am10": "No encontré en el texto principal la financiación de los estudios incluidos.",
+     "am11": "Modelo de efectos aleatorios de tres niveles que contempla varias validaciones en una misma cohorte, con análisis de sensibilidad.",
+     "am12": "Los análisis de sensibilidad descriptos no separan los estudios según su riesgo de sesgo.",
+     "am13": "Presenta el riesgo de sesgo por estudio, pero las conclusiones casi no lo incorporan.",
+     "am14": "Explica que el 88,8% de la variación es entre cohortes y da un intervalo de predicción de 0,676 a 0,987.",
+     "am15": "No hizo gráfico de embudo por tener menos de 10 estudios y reconoce que el sesgo de publicación es posible.",
+     "am16": "Declara no tener conflictos de interés ni financiación."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Artículo",
+   "fuente": "Front Med (Lausanne)",
+   "fecha": "2026-12-02",
+   "agregado": "2026-12-21",
+   "titulo": "Mortalidad a 28 días en sepsis con lesión hepática aguda: un modelo que pierde calibración al salir de su hospital",
+   "resumen": "Desarrollado con 307 pacientes de un hospital chino (AUC corregida 0,894), baja a 0,764 en una base de Estados Unidos y sobrestima el riesgo: predice 39,6% y se observa 31,2%.",
+   "porque": "Caso claro para enseñar por qué una buena AUC interna no alcanza y hay que pedir calibración externa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43201200/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "alto",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Un solo hospital, retrospectivo, y se exigió tener disponibles los 11 predictores finales para entrar al estudio.",
+     "d2": "Todos los predictores se miden en las primeras 24 horas, antes del momento de predicción.",
+     "d3": "Muerte a los 28 días por cualquier causa, verificada con tres fuentes.",
+     "d4": "137 muertes para 28 variables candidatas, la selección no se repitió en el bootstrap y la calibración externa falló (pendiente 0,388).",
+     "apl": "Derivado en China con interleucina-6, no siempre disponible, y mal calibrado fuera de su centro."
+    }
+   }
+  },
+  {
+   "alg": "Casos parecidos (vecinos más cercanos)",
+   "tipo": "Artículo",
+   "fuente": "JMIR Med Inform",
+   "fecha": "2026-12-16",
+   "agregado": "2026-12-21",
+   "titulo": "Búsqueda de casos similares en historias clínicas de medicina tradicional china con evidencia estructurada",
+   "resumen": "Convierte texto libre en campos auditables y los suma a la búsqueda por palabras: entre los 10 primeros resultados, la proporción de casos pertinentes subió de 0,313 a 0,400 según dos médicos.",
+   "porque": "Interesa el método: recuperar casos parecidos mostrando en qué campos se parecen, algo útil para revisar prestaciones.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43197018/",
+   "eval": {
+    "diseno": "metodo",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Evaluación fuera de línea con solo 15 consultas y 453 pares; el acuerdo entre los dos médicos fue bajo (kappa 0,297) y no hubo validación externa."
+    },
+    "nivel": "Baja"
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "J Eval Clin Pract, diciembre de 2026",
+   "fecha": "",
+   "agregado": "2026-12-21",
+   "titulo": "Pronóstico jerárquico de los ingresos por guardia en los hospitales de Gales",
+   "resumen": "Con datos mensuales de 2016 a 2023 y 408 series, el suavizado exponencial sumado de abajo hacia arriba redujo el error entre 37% y 44% frente a repetir el valor del mismo mes del año anterior.",
+   "porque": "Sirve para que las proyecciones por hospital, región y total cierren entre sí al planificar recursos a 6 meses.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43185571/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "incierta"
+    },
+    "just": {
+     "d1": "Ingresos mensuales del sistema público de Gales, abril de 2016 a agosto de 2023: 26 hospitales y 7 organismos.",
+     "d2": "Usa la propia historia de cada serie, disponible al momento de pronosticar.",
+     "d3": "Recuento administrativo de ingresos por guardia.",
+     "d4": "25 cortes sucesivos con pronósticos probabilísticos, pero las ventanas se superponen, incluye la pandemia y no hay validación en otro sistema.",
+     "apl": "El método es trasladable, pero requiere series mensuales completas por hospital; se probó solo en Gales."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "J Infect Public Health",
+   "fecha": "2026-12-15",
+   "agregado": "2026-12-21",
+   "titulo": "Datos de guardia para anticipar epidemias de Mycoplasma pneumoniae en escolares de Corea del Sur",
+   "resumen": "Con 439 semanas de datos nacionales, el modelo ARIMAX actualizado cada semana dio la alarma 8 y 2 semanas antes que la vigilancia centinela; el modelo sin actualizar no detectó ninguna epidemia.",
+   "porque": "Muestra que un pronóstico tiene que reentrenarse seguido para servir como alerta de demanda pediátrica.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211516/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "incierto",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Sistema nacional de información de guardias, niños de 7 a 12 años, 439 semanas entre 2017 y 2025.",
+     "d2": "Compara tres definiciones de caso; el abstract no detalla las variables externas del modelo.",
+     "d3": "Compara con las series de vigilancia centinela, una fuente externa al modelo.",
+     "d4": "Entrenó hasta 2022 y probó en 2023-2025, pero solo hubo dos inicios de epidemia y el abstract no informa falsas alarmas.",
+     "apl": "Depende de un registro nacional de guardias en tiempo real y de la dinámica epidémica coreana."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Antimicrob Steward Healthc Epidemiol",
+   "fecha": "2026-09-03",
+   "agregado": "2026-12-21",
+   "titulo": "Suspender el aislamiento de contacto por SAMR no aumentó las infecciones en un sistema pediátrico",
+   "resumen": "Con gráficos U anuales de 2014 a 2025, la tasa de infecciones hospitalarias por SAMR bajó en el conjunto del sistema y se mantuvo estable en las neonatologías tras suspender el aislamiento en octubre de 2018.",
+   "porque": "Ejemplo de gráfico de control para vigilar si retirar una práctica costosa trae daño.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43195284/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "si",
+     "ram3": "si",
+     "ram4": "nc"
+    },
+    "just": {
+     "ram0": "Todos los internados de dos hospitales pediátricos terciarios de un mismo sistema; los autores dudan de que se repita en otros ámbitos.",
+     "ram1": "Antes y después sin grupo control ni ajuste por otras medidas de prevención.",
+     "ram2": "Vigilancia prospectiva continua de toda la población internada durante 12 años.",
+     "ram3": "Definiciones estándar de la red nacional de vigilancia (NHSN) en todo el período.",
+     "ram4": "Usa definiciones estandarizadas, pero no menciona evaluación ciega."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Pediatr Qual Saf",
+   "fecha": "2026-12-11",
+   "agregado": "2026-12-21",
+   "titulo": "Menos antibióticos en recién nacidos de 35 semanas o más con una guía estandarizada de sepsis precoz",
+   "resumen": "La exposición a antibióticos bajó de 4,7% a 2,7% en una neonatología de nivel III; en la de nivel II no hubo señal de cambio en el gráfico de control. No hubo casos de sepsis con cultivo positivo.",
+   "porque": "Modelo de indicadores para auditar antibióticos en neonatología: resultado, adherencia y medidas de seguridad en gráficos U.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179075/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "no",
+     "ram2": "nc",
+     "ram3": "si",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Dos neonatologías de un mismo sistema académico de Estados Unidos.",
+     "ram1": "Antes y después sin control ni ajuste; los autores no descartan tendencias propias del período.",
+     "ram2": "18 meses previos y solo 8 posteriores; el texto no informa pérdidas ni si cambió la población.",
+     "ram3": "Datos mensuales de la historia clínica electrónica validados con revisión manual en ambos períodos.",
+     "ram4": "Recibir o no un antibiótico sistémico es un dato objetivo."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Ann Surg",
+   "fecha": "2026-12-14",
+   "agregado": "2026-12-21",
+   "titulo": "Programa de coaching para cirujanos y resultados de los pacientes: ensayo aleatorizado por conglomerados",
+   "resumen": "En 42 cirujanos de Francia y 20.791 cirugías, el coaching con devolución de indicadores no redujo los eventos adversos mayores frente al control (razón de riesgos relativos 1,00; IC 95% 0,93 a 1,06).",
+   "porque": "Los eventos bajaron igual en ambos grupos: sin grupo control, la mejora se habría atribuido al programa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43182019/",
+   "eval": {
+    "diseno": "eca",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "nc",
+     "ram2": "nc",
+     "ram3": "si",
+     "ram4": "nc"
+    },
+    "just": {
+     "ram0": "42 cirujanos de 14 servicios; el abstract no dice cómo se los invitó ni cuántos no aceptaron.",
+     "ram1": "Aleatorizó pares de cirujanos emparejados; el abstract no informa si la asignación fue oculta.",
+     "ram2": "Incluyó todas las cirugías de adultos de esos cirujanos; el abstract no informa abandonos.",
+     "ram3": "Mismo resultado compuesto a 30 días en ambos grupos, ajustado por la mezcla de casos.",
+     "ram4": "El abstract no dice si quienes evaluaron los eventos conocían el grupo."
+    }
+   }
+  },
+  {
+   "alg": "Validación de puntajes de gravedad (PIM, PRISM)",
+   "tipo": "Artículo",
+   "fuente": "Pediatr Crit Care Med",
+   "fecha": "2026-12-16",
+   "agregado": "2026-12-21",
+   "titulo": "Espacio muerto alveolar calculado con gases venosos centrales y mortalidad en terapia pediátrica, ajustado por PRISM III",
+   "resumen": "En 687 niños ventilados, un valor más alto se asoció con mayor mortalidad (OR 1,42 por desvío estándar) aun después de ajustar por PRISM III e inmunosupresión.",
+   "porque": "No valida el PRISM III: muestra su uso como ajuste por gravedad antes de atribuir un resultado a otro factor.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43196776/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "nc",
+     "ram1": "si",
+     "ram2": "nc",
+     "ram3": "nc",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Un solo centro, 2013-2021, y solo niños ventilados con catéter venoso central y gases en las primeras 96 horas.",
+     "ram1": "Ajustó por PRISM III, inmunosupresión e índice de oxigenación estimado.",
+     "ram2": "Estudio retrospectivo; el abstract no informa datos faltantes ni pérdidas.",
+     "ram3": "Estimó el gas arterial con una corrección fija de 4 mm Hg; el momento de la muestra varió dentro de las 96 horas.",
+     "ram4": "La mortalidad es un resultado objetivo."
     }
    }
   }
