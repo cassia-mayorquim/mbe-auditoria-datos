@@ -1,6 +1,6 @@
 {
  "app": "mineria-datos-salud",
- "actualizado": "2026-12-21T09:51:00Z",
+ "actualizado": "2026-12-28T09:49:39Z",
  "novedades": [
   {
    "alg": "Regresión logística y modelos de predicción",
@@ -845,6 +845,393 @@
      "ram3": "Estimó el gas arterial con una corrección fija de 4 mm Hg; el momento de la muestra varió dentro de las 96 horas.",
      "ram4": "La mortalidad es un resultado objetivo."
     }
+   }
+  },
+  {
+   "alg": "Reglas de asociación (canasta)",
+   "tipo": "Artículo",
+   "fuente": "J Med Econ",
+   "fecha": "2026-12-23",
+   "agregado": "2026-12-28",
+   "titulo": "Patrones de comorbilidad, uso y gasto ambulatorio en pacientes con demencia: cohorte retrospectiva de 11 años con reglas de asociación y regresión",
+   "resumen": "En 3.637 pacientes con demencia de un hospital coreano, las reglas que más pesaron unieron enfermedad cerebrovascular e hipertensión con los cuartiles más altos de consultas; los efectos sobre el gasto fueron chicos e inestables.",
+   "porque": "Muestra cómo combinar reglas de asociación con modelos de conteo y de costo para ver qué combinaciones de diagnósticos concentran consultas.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43230999/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "no",
+     "ram1": "si",
+     "ram2": "nc",
+     "ram3": "si",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Un solo hospital terciario de Corea, pacientes de 60 años o más con demencia como diagnóstico principal (2012-2022).",
+     "ram1": "Los modelos de regresión ajustaron y usaron el tiempo de seguimiento como offset; el abstract no lista todas las covariables.",
+     "ram2": "El seguimiento terminó en la muerte intrahospitalaria o en enero de 2023; no informa pérdidas y solo 3.196 tuvieron más de un año.",
+     "ram3": "Consultas y gastos salen del registro del hospital, con la misma fuente para todos.",
+     "ram4": "Resultados administrativos objetivos (consultas y montos facturados)."
+    }
+   }
+  },
+  {
+   "alg": "Reglas de asociación (canasta)",
+   "tipo": "Artículo",
+   "fuente": "Depress Anxiety",
+   "fecha": "2026-12-23",
+   "agregado": "2026-12-28",
+   "titulo": "Comorbilidad somática en la depresión: análisis de reglas de asociación y clases latentes",
+   "resumen": "Con registros ambulatorios de 18.922 pacientes con depresión en China, describe las combinaciones de enfermedades físicas más frecuentes, una red de comorbilidad y cinco perfiles de pacientes.",
+   "porque": "Ejemplo de uso conjunto de reglas de asociación, redes y clases latentes para describir la carga de comorbilidad de una cartera.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236538/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "si",
+     "ram1": "nc",
+     "ram2": "nc",
+     "ram3": "nc",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Registros de un sistema municipal de vigilancia de salud mental, con 18.922 pacientes.",
+     "ram1": "Es descriptivo y transversal: no compara grupos ni ajusta por confusión.",
+     "ram2": "Diseño transversal, sin seguimiento.",
+     "ram3": "Las 36 condiciones salen de registros ambulatorios; el abstract no explica cómo se codificaron.",
+     "ram4": "Diagnósticos registrados, sin intervención del evaluador; la solución de cinco clases se presenta como exploratoria."
+    }
+   }
+  },
+  {
+   "alg": "Clusters y fenotipos",
+   "tipo": "Artículo",
+   "fuente": "Infect Drug Resist",
+   "fecha": "2026-12-18",
+   "agregado": "2026-12-28",
+   "titulo": "Fenotipos clínicos en adultos mayores con shock séptico: identificación y replicación independiente en dos cohortes",
+   "resumen": "Con 12 variables de laboratorio y k-means encuentra dos fenotipos que se repiten en una UTI china (1.166 pacientes) y en MIMIC-IV (1.707); el de compromiso hepatorrenal muere más, pero no mejora la predicción.",
+   "porque": "Buen ejemplo de exigir replicación externa a un análisis de clusters y de no confundir fenotipo con modelo predictivo.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236405/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Dos cohortes independientes: una UTI terciaria china y la base MIMIC-IV de Estados Unidos.",
+     "d2": "Doce variables de laboratorio de rutina al inicio, medidas en ventanas distintas en cada cohorte.",
+     "d3": "Mortalidad intrahospitalaria y a 90 días, resultados objetivos.",
+     "d4": "La separación fue modesta (silueta 0,229) y el fenotipo agregó solo 0,002 a la discriminación; no informa faltantes ni calibración.",
+     "apl": "Adultos mayores en UTI de China y Estados Unidos; los autores piden validación prospectiva antes de usarlo."
+    }
+   }
+  },
+  {
+   "alg": "Árboles de decisión y reglas clínicas",
+   "tipo": "Artículo",
+   "fuente": "Comput Biol Med",
+   "fecha": "2026-12-24",
+   "agregado": "2026-12-28",
+   "titulo": "Cómo elegir árboles de decisión eficaces para enseñar tareas de clasificación médica",
+   "resumen": "Con 199 participantes legos encontró que un árbol de tamaño intermedio rinde mejor que uno muy simple o uno muy grande, porque las reglas largas se olvidan; luego lo probó en otro problema clínico.",
+   "porque": "Útil para diseñar reglas de auditoría: más ramas no siempre es mejor si quien las aplica no las recuerda.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240344/",
+   "eval": {
+    "diseno": "metodo",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Participantes legos de Amazon Mechanical Turk, recuerdo inmediato y una segunda prueba con 124 personas; los autores piden validar con profesionales."
+    },
+    "nivel": "Baja"
+   }
+  },
+  {
+   "alg": "Análisis discriminante",
+   "tipo": "Artículo",
+   "fuente": "J Inherit Metab Dis",
+   "fecha": "",
+   "agregado": "2026-12-28",
+   "titulo": "Metabolómica no dirigida en enfermedad mitocondrial: un nuevo enfoque para el diagnóstico",
+   "resumen": "Con análisis discriminante OPLS-DA sobre metabolitos plasmáticos separó a 35 personas con enfermedad mitocondrial de controles, con sensibilidad de 91,4% y especificidad de 98,6%.",
+   "porque": "Recuerda que un discriminante con pocos casos y sin validación externa suele sobreestimar el rendimiento diagnóstico.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242104/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "incierto",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "35 personas con trastornos mitocondriales diversos; el abstract no dice cómo se eligieron ni los controles.",
+     "d2": "Metabolitos plasmáticos medidos en laboratorio.",
+     "d3": "Diagnóstico de enfermedad mitocondrial ya establecido.",
+     "d4": "Muy pocos casos para un modelo multivariado de muchos metabolitos y sin validación externa (solo Q2y 0,71).",
+     "apl": "Prueba de laboratorio de alta complejidad, todavía exploratoria."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Artículo",
+   "fuente": "Lupus Sci Med",
+   "fecha": "2026-12-24",
+   "agregado": "2026-12-28",
+   "titulo": "Validación externa del puntaje SLESIS-R para predecir infecciones graves en lupus en la cohorte latinoamericana GLADEL",
+   "resumen": "En 1.016 pacientes de 43 centros de 10 países, el puntaje discriminó muy bien (AUC 0,90) pero subestimó mucho el riesgo absoluto (observado/esperado 5,19), así que hay que recalibrarlo.",
+   "porque": "Validación en población latinoamericana: ejemplo claro de buena discriminación con mala calibración.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241071/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "baja"
+    },
+    "just": {
+     "d1": "Cohorte observacional multicéntrica de 43 centros de 10 países latinoamericanos.",
+     "d2": "Variables basales del puntaje registradas al ingreso a la cohorte.",
+     "d3": "Infección grave definida como la que requiere internación en el primer año.",
+     "d4": "208 eventos, evaluó discriminación y calibración; incluyó solo pacientes con datos completos y no aclara cuántos quedaron fuera.",
+     "apl": "Población latinoamericana con resultado de internación, cercana a la auditoría local."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Artículo",
+   "fuente": "Open Heart",
+   "fecha": "2026-12-25",
+   "agregado": "2026-12-28",
+   "titulo": "Validación externa temporal de las sucesivas versiones de QRISK en bases de datos observacionales: cohorte multinacional",
+   "resumen": "En diez bases de datos entre 2007 y 2024, las versiones nuevas de QRISK no mejoraron de verdad la discriminación; sobreestimaron el riesgo y el beneficio neto al umbral británico fue negativo.",
+   "porque": "Enseña a pedir calibración y beneficio neto, no solo AUC, antes de aceptar que una versión nueva de un puntaje es mejor.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241952/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "bajo",
+     "apl": "incierta"
+    },
+    "just": {
+     "d1": "Diez bases observacionales, entre ellas CPRD del Reino Unido, con cohortes fijas y originales.",
+     "d2": "Predictores definidos por cada versión de QRISK a partir de registros clínicos.",
+     "d3": "Enfermedad cardiovascular registrada en las bases.",
+     "d4": "Validación temporal y externa con discriminación, calibración (razón 0,34 a 1,14) y beneficio neto.",
+     "apl": "Bases de Europa y otros países; no incluye datos de Argentina."
+    }
+   }
+  },
+  {
+   "alg": "Regresión logística y modelos de predicción",
+   "tipo": "Revisión",
+   "fuente": "Oral Surg Oral Med Oral Pathol Oral Radiol",
+   "fecha": "2026-11-19",
+   "agregado": "2026-12-28",
+   "titulo": "Modelos estadísticos y de machine learning para predecir osteorradionecrosis en cáncer de cabeza y cuello: revisión sistemática y metaanálisis",
+   "resumen": "Reúne 13 estudios con 13.043 pacientes: sensibilidad combinada 0,77 y especificidad 0,69; solo 4 tuvieron validación externa y 6 informaron calibración.",
+   "porque": "Ejemplo de revisión que aplica PROBAST+AI y muestra los huecos típicos de los modelos publicados.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43243467/",
+   "eval": {
+    "diseno": "rs",
+    "resp": {
+     "am1": "si",
+     "am2": "no",
+     "am3": "parcial",
+     "am4": "parcial",
+     "am5": "no",
+     "am6": "no",
+     "am7": "no",
+     "am8": "parcial",
+     "am9": "si",
+     "am10": "no",
+     "am11": "parcial",
+     "am12": "no",
+     "am13": "parcial",
+     "am14": "parcial",
+     "am15": "no",
+     "am16": "no",
+     "meta": true
+    },
+    "just": {
+     "am1": "Pregunta clara sobre modelos de predicción de osteorradionecrosis en pacientes irradiados.",
+     "am2": "El abstract cita PRISMA pero no menciona protocolo registrado.",
+     "am3": "Incluye modelos estadísticos y de machine learning; no justifica los diseños.",
+     "am4": "Cuatro bases y literatura gris hasta junio de 2026; no detalla la estrategia.",
+     "am5": "El abstract no informa selección por duplicado.",
+     "am6": "El abstract no informa extracción por duplicado.",
+     "am7": "No figura la lista de excluidos.",
+     "am8": "Describe fuentes de datos y algoritmos de forma general.",
+     "am9": "Evaluó el riesgo de sesgo con PROBAST+AI.",
+     "am10": "No informa la financiación de los estudios incluidos.",
+     "am11": "Metaanálisis con OpenMeta y MetaDTA; el abstract no detalla el modelo.",
+     "am12": "No dice si analizó el efecto del riesgo de sesgo en el resultado combinado.",
+     "am13": "Reconoce la falta de validación externa y de calibración al interpretar.",
+     "am14": "Señala heterogeneidad importante, sin detallar su análisis.",
+     "am15": "No informa evaluación del sesgo de publicación.",
+     "am16": "No figuran conflictos de interés en el abstract."
+    }
+   }
+  },
+  {
+   "alg": "Casos parecidos (vecinos más cercanos)",
+   "tipo": "Artículo",
+   "fuente": "Artif Intell Med",
+   "fecha": "2026-12-22",
+   "agregado": "2026-12-28",
+   "titulo": "Análisis de variables en casos límite de series clínicas mediante redes de vecinos más cercanos",
+   "resumen": "Propone comparar a cada paciente con sus vecinos más parecidos que tuvieron otro desenlace para encontrar qué variables marcan la diferencia; lo prueba en tres bases de UTI.",
+   "porque": "Idea aplicable a auditoría: buscar casos parecidos con resultados distintos para ver qué los separa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43242803/",
+   "eval": {
+    "diseno": "metodo",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Estudio metodológico en bases públicas de UTI (PhysioNet 2012, MIMIC-III, eICU) sin evaluación prospectiva ni impacto clínico."
+    },
+    "nivel": "Baja"
+   }
+  },
+  {
+   "alg": "Ley de Benford",
+   "tipo": "Artículo",
+   "fuente": "Patterns (N Y)",
+   "fecha": "2026-09-29",
+   "agregado": "2026-12-28",
+   "titulo": "Un marco bayesiano basado en la ley de Benford para detectar anomalías en datos científicos",
+   "resumen": "Presenta un método bayesiano que estima qué parte de un conjunto de datos sigue la ley de Benford y con cuánta incertidumbre, y lo aplica a bases de bioactividad.",
+   "porque": "Ofrece una forma de medir la desviación de Benford con incertidumbre, útil para comparar conjuntos de facturas de distinto tamaño.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236779/",
+   "eval": {
+    "diseno": "metodo",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Validado con simulaciones y datos reales de bioactividad; no se aplicó a facturación ni a datos de salud."
+    },
+    "nivel": "Baja"
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "Front Public Health",
+   "fecha": "2026-12-09",
+   "agregado": "2026-12-28",
+   "titulo": "Pronóstico de corto plazo de camas según el régimen temporal y traducción a reglas de reserva: prueba de concepto retrospectiva",
+   "resumen": "Con una serie pública de 25 días de camas en Wuhan comparó persistencia, Holt amortiguado, Ridge y un híbrido; ningún modelo ganó en todos los períodos y los simples rindieron igual en la meseta.",
+   "porque": "Recuerda comparar siempre contra un método simple antes de pagar por un modelo de pronóstico complejo.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43236141/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "alto",
+     "d2": "incierto",
+     "d3": "bajo",
+     "d4": "alto",
+     "apl": "alta"
+    },
+    "just": {
+     "d1": "Una sola serie pública de 25 días de la red hospitalaria de Wuhan durante la pandemia.",
+     "d2": "Serie de ocupación reconciliada desde datos públicos secundarios.",
+     "d3": "Camas ocupadas, dato objetivo.",
+     "d4": "Muy pocos puntos (evaluación en 5 fechas) y las salidas de guardia y quirófano no se validaron.",
+     "apl": "Contexto de pandemia en China; los autores aclaran que no sirve para uso operativo sin validación."
+    }
+   }
+  },
+  {
+   "alg": "Pronóstico de demanda",
+   "tipo": "Artículo",
+   "fuente": "PLoS Comput Biol",
+   "fecha": "2026-12-22",
+   "agregado": "2026-12-28",
+   "titulo": "El valor de los datos de internación para pronosticar la carga hospitalaria durante la pandemia de COVID-19",
+   "resumen": "Con modelos de Poisson y doce fuentes de datos de Estados Unidos, sumar las internaciones redujo el error del pronóstico entre 16% y 57% según el horizonte.",
+   "porque": "Argumento para sostener la notificación de internaciones: es el dato que más mejora el pronóstico de demanda.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43227181/",
+   "eval": {
+    "diseno": "modelo",
+    "resp": {
+     "d1": "bajo",
+     "d2": "bajo",
+     "d3": "bajo",
+     "d4": "incierto",
+     "apl": "incierta"
+    },
+    "just": {
+     "d1": "Datos estatales de Estados Unidos de doce fuentes durante la pandemia.",
+     "d2": "Indicadores de vigilancia disponibles al momento del pronóstico (positividad, casos, guardia, consultas).",
+     "d3": "Internaciones por COVID-19 notificadas.",
+     "d4": "Comparó RMSE a 1, 2 y 3 semanas; el abstract no informa intervalos de predicción ni validación fuera del período.",
+     "apl": "Sistema de vigilancia estadounidense; la idea es trasladable pero los datos no."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Anesthesiology",
+   "fecha": "2026-12-24",
+   "agregado": "2026-12-28",
+   "titulo": "Repensar la rutina: test de embarazo según riesgo antes de la anestesia en un sistema de salud pediátrico",
+   "resumen": "En 4.765 anestesias electivas, pasar de test universal a test según riesgo bajó los tests de 82,8% a 35,1%, medido con series de tiempo interrumpidas y gráficos p, sin embarazos no detectados.",
+   "porque": "Ejemplo de uso de gráficos de control para auditar el impacto de un cambio de protocolo sobre estudios innecesarios.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237471/",
+   "eval": {
+    "diseno": "cohorte",
+    "resp": {
+     "ram0": "si",
+     "ram1": "no",
+     "ram2": "si",
+     "ram3": "si",
+     "ram4": "si"
+    },
+    "just": {
+     "ram0": "Todas las anestesias electivas elegibles de un sistema pediátrico terciario.",
+     "ram1": "Antes y después sin grupo control; la serie de tiempo controla la tendencia pero no otras causas.",
+     "ram2": "Mismo sistema y criterios en ambos períodos, con registro en la historia clínica electrónica.",
+     "ram3": "El test documentado se midió igual antes y después.",
+     "ram4": "Resultado objetivo (test documentado en el registro)."
+    }
+   }
+  },
+  {
+   "alg": "Control estadístico de procesos",
+   "tipo": "Artículo",
+   "fuente": "Int J Obstet Anesth",
+   "fecha": "2026-12-07",
+   "agregado": "2026-12-28",
+   "titulo": "Plataforma automatizada de CUSUM para el entrenamiento en peridural obstétrica: implementación piloto",
+   "resumen": "Generó curvas CUSUM en tiempo real para residentes; solo 33 de 111 usuarios cargaron procedimientos y apenas 3 alcanzaron el umbral de competencia.",
+   "porque": "Muestra que el CUSUM sirve para seguir curvas de aprendizaje, pero depende de que la carga de datos sea completa.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233762/",
+   "eval": {
+    "diseno": "metodo",
+    "resp": {
+     "nivel": "Baja"
+    },
+    "just": {
+     "nivel": "Piloto de un solo centro con carga voluntaria (30% de usuarios activos) y solo 11 encuestas respondidas."
+    },
+    "nivel": "Baja"
    }
   }
  ],
